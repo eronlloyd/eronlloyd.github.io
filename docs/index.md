@@ -2,6 +2,7 @@
 hide:
   - navigation
   - toc
+render_macros: true
 ---
 
 <div class="home-hero" markdown>
@@ -79,14 +80,7 @@ everywhere, for everyone.
 
 <div class="home-posts" markdown>
 
-- [How Corruption Ruins Our World](blog/posts/how_corruption_ruins_our_world.md)
-  <span>Corruption, Democracy</span>
-- [My Journey into Telecom](blog/posts/my_journey_into_telecom.md)
-  <span>ICT</span>
-- [Certification Review: BICSI Data Center Design Consultant (DCDC)](blog/posts/bicsi_dcdc_certification_review.md)
-  <span>ICT, Certifications</span>
-- [Upgrade Your Learning for ICT Career Success](blog/posts/upgrade_your_learning_for_ict_career_success.md)
-  <span>Learning, Certifications</span>
+{{ latest_posts(4) }}
 
 </div>
 
