@@ -1,17 +1,15 @@
 /* Homepage only: every rule is scoped to a .home-* class used in docs/index.md. */
 
 .md-typeset .home-hero {
-  --home-green: #17452a;
-
   display: grid;
   grid-template-columns: minmax(0, 1fr) 14rem;
   gap: 3rem;
   align-items: center;
   padding: 2.4rem 0;
   color: #fff;
-  background: var(--home-green);
+  background: var(--site-hero-color);
   /* Extend the background to the window edges without a horizontal scrollbar. */
-  box-shadow: 0 0 0 100vmax var(--home-green);
+  box-shadow: 0 0 0 100vmax var(--site-hero-color);
   clip-path: inset(0 -100vmax);
 }
 
@@ -85,7 +83,7 @@
 
 .md-typeset .home-hero .home-hero__primary,
 .md-typeset .home-hero .md-button:is(:hover, :focus-visible) {
-  color: var(--home-green);
+  color: var(--site-hero-color);
   background: #fff;
   border-color: #fff;
 }
