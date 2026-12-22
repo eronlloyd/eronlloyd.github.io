@@ -20,7 +20,15 @@ pro-democracy and anti-corruption reform.
 
 </div>
 
+<div class="home-hero__profile" markdown>
+
 ![Eron Lloyd](assets/images/eron-lloyd-headshot.png){ .home-hero__photo width="478" height="491" }
+
+[:fontawesome-brands-github: GitHub](https://github.com/eronlloyd)
+[:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/eronlloyd)
+{ .home-hero__links }
+
+</div>
 
 </div>
 

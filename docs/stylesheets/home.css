@@ -52,6 +52,31 @@
   border-radius: 0.4rem;
 }
 
+.md-typeset .home-hero__profile p {
+  margin: 0;
+}
+
+.md-typeset .home-hero .home-hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  margin-top: 0.8rem;
+}
+
+.md-typeset .home-hero__links a {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  padding: 0.2rem 0;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.md-typeset .home-hero__links a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+
 .md-typeset .home-hero .md-button {
   margin: 0.4rem 0.4rem 0 0;
   color: #fff;
@@ -128,9 +153,8 @@
     flex-direction: column;
   }
 
-  /* Show the photo above the introduction. */
-  .md-typeset .home-hero > p {
+  /* Show the photo and profile links above the introduction. */
+  .md-typeset .home-hero__profile {
     order: -1;
-    margin: 0;
   }
 }
