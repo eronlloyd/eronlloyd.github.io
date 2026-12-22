@@ -1,0 +1,29 @@
+/* Site colors for light and dark mode. */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #1f5a96;
+  --md-primary-fg-color--light: #1f5a96;
+  --md-primary-fg-color--dark: #12304f;
+  --md-primary-bg-color: #fff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.8);
+  --md-accent-fg-color: #1f5a96;
+  --md-accent-fg-color--transparent: #1f5a961a;
+  --md-typeset-a-color: #1f5a96;
+  --site-hero-color: #12304f;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #173f69;
+  --md-primary-fg-color--light: #173f69;
+  --md-primary-fg-color--dark: #11283f;
+  --md-primary-bg-color: #fff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.8);
+  --md-accent-fg-color: #8ebcf0;
+  --md-accent-fg-color--transparent: #8ebcf01a;
+  --md-typeset-a-color: #8ebcf0;
+  --site-hero-color: #11283f;
+}
+
+/* The theme fades unselected tabs too far to read comfortably. */
+.md-tabs__link {
+  opacity: 0.95;
+}
