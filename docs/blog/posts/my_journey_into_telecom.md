@@ -8,7 +8,7 @@ categories:
 
 # My Journey into Telecom
 
-![](/assets/images/my_journey_into_telecom.png){ width="800" }
+![](../../assets/images/my_journey_into_telecom.png){ width="800" }
 
 !!! note
 

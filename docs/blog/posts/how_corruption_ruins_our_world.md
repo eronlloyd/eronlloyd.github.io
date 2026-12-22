@@ -9,7 +9,7 @@ categories:
 # How Corruption Ruins Our World
 
 <figure markdown="span">
-  ![](https://cdn-images-1.medium.com/max/800/1*s6Hgse8nFRCNtesFexaFGg.jpeg){ width="800" }
+  ![](../../assets/images/how_corruption_ruins_our_world.jpg){ width="800" }
   <figcaption>Mayor Vaughn Spencer, Police Chief William Heim, and I at a community event. Over time, I became the mayor’s right hand for nearly everything, and proudly immersed myself in my role. MediaNews Group/Reading Eagle via Getty Images.</figcaption>
 </figure>
 
@@ -403,7 +403,7 @@ On election night, as the the poll returns were nearing completion, I realized w
 
 In the weeks after the election and before the FBI raid, I believed I still wanted a future in government. I thought I could recover my personal work and find a way to move on. If things had been different, that’s probably what would have happened. But I’m actually glad it didn’t, because I was still contaminated by corruption and could have sunk much deeper into that culture in another place.
 
-The rest, at that point, is literally history, but certainly not the history I wanted to make. In always trying to “win” everything we faced, lines were blurred in the beginning, and thickened into a fog of war in the end. Yet we still lost, and at a tremendous cost to ourselves and very community we originally were fighting for. But it wasn’t just the election that we lost. Along the way, in the pursuit of winning, we lost our moral compass, and our ethical guardrails, due to the allowance of a corruptive influence in our work.
+The rest, at that point, is literally history, but certainly not the history I wanted to make. In always trying to “win” everything we faced, lines were blurred in the beginning, and thickened into a fog of war in the end. Yet we still lost, and at a tremendous cost to ourselves and very community we originally were fighting for. But it wasn’t just the election that we lost. Along the way in the pursuit of winning, we lost our moral compass and ethical guardrails, due to the allowance of a corruptive influence in our work.
 
 Mayor Spencer was fond of the following passage in [a speech by President Theodore Roosevelt, entitled Citizen in the Republic](https://www.mentalfloss.com/article/63389/roosevelts-man-arena), which he would cite regularly:
 
@@ -440,7 +440,7 @@ But what I can’t live with is the thought that this problem will continue to p
 
 Corruption will continue until we see the problem for what it is, and solve it in ways to stop it for good. I want my personal story to help others keep their eyes wide open, and hopefully do something about it. That begins with awareness, and there are two actions I urge both individuals and organizations to commit to:
 
-1. For organizations of all shapes and sizes, public and private, **provide and require training of an officially adopted code of ethics, and specifically call out behaviors associated with bribery and corruption as zero tolerance offenses.** [Transparency International provides anti-corruption toolkits](https://www.transparency.org/en/toolkits) for all segments of society to build their program on.
+1. For organizations of all shapes and sizes, public and private, **provide and require training of an officially adopted code of ethics, and specifically call out behaviors associated with bribery and fraud as zero tolerance offenses.** [Transparency International provides anti-corruption toolkits](https://www.transparency.org/en/toolkits) for all segments of society to build their program on.
 2. For individuals, **ensure you are trained and fully aware of your organization’s code of ethics, including how to safely report violations. As soon as you sense something is wrong, stand up, speak out, push back, and if you aren’t being heard, walk out.** Nothing you think you’re doing in an organization is worth the risk of compromising your values and ethics or breaking the law. In the end, you’ll only allow your values and ethics to be compromised.
 
 As for me, although that chapter is now over, my story is not. I entered politics as a reformer, and I have returned to my roots as a reformer of politics, beginning with corruption. I will continue to write about my efforts moving forward, for those interested. And if you have read this far, I thank you immensely for your interest in my experience, and hope you’ll join me in the fight for our collective future.
@@ -478,6 +478,11 @@ Every time someone in a leadership role is charged with corruption, you’ll ine
 To me it felt more like a hollow cliché, targeted at specific powerful people and not a broad critique, yet beneath the cynical superficiality lies a more profound statement with a real history. In [Dr. Brian Klaas’ book _Corruptible: Who Gets Power and How it Changes Us_](https://brianpklaas.com/corruptible), I learned that the quote originated [in a letter from John Emerich Edward Dalberg-Acton (Lord Acton) to Archbishop Mandell Creighton](https://history.hanover.edu/courses/excerpts/165acton.html) in 1887:
 
 > _I cannot accept your canon that we are to judge Pope and King unlike other men, with a favorable presumption that they did no wrong. If there is any presumption it is the other way against holders of power, increasing as the power increases. Historic responsibility \[that is, the later judgment of historians\] has to make up for the want of legal responsibility \[that is, legal consequences during the rulers’ lifetimes\]._ **_Power tends to corrupt and absolute power corrupts absolutely._** _Great men are almost always bad men, even when they exercise influence and not authority: still more when you superadd the tendency or the certainty of corruption by authority. There is no worse heresy than that the office sanctifies the holder of it._
+
+<figure markdown="span">
+  ![](../../assets/images/creighton_and_acton.jpg)
+  <figcaption>Archbishop Mandell Creighton [Left], John Emerich Edward Dalberg-Acton (Lord Acton) [Right]. Photos courtesy <a href="https://www.wikipedia.org">Wikipedia</a>.</figcaption>
+</figure>
 
 The statement, as is often the case, is so much more substantive in its original context. Through stories like that of Lord Acton’s above, Dr. Brian Klaas, a professor of global politics at University College London, sought out to answer four questions related to this quote:
 

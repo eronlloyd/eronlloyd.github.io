@@ -1,0 +1,80 @@
+[project]
+site_name = "Eron Lloyd"
+site_url = "https://www.eronlloyd.com"
+nav = [
+  { "Home" = "index.md" },
+  { "About" = "about.md" },
+  { "CV" = "cv/index.md" },
+  { "Projects" = "projects/index.md" },
+  { "Blog" = ["blog/index.md"] },
+]
+
+[project.theme]
+# "classic" keeps the Material for MkDocs look; "modern" is Zensical's own.
+variant = "classic"
+palette.primary = "green"
+features = [
+  "content.code.copy",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.footer",
+  "navigation.sections",
+  "navigation.top",
+  "toc.follow",
+  "toc.integrate",
+  "search.suggest",
+  "search.highlight",
+  "search.share",
+]
+
+[project.plugins.blog]
+post_url_format = "{slug}"
+
+[project.plugins.tags]
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+pymdownx.blocks.caption = {}
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+
+[project.extra.consent]
+title = "Cookie consent"
+description = """
+We use cookies to recognize your repeated visits and preferences, as well
+as to measure the effectiveness of our documentation and whether users
+find what they're searching for. With your consent, you're helping us to
+make our documentation better.
+"""
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/eronlloyd"
+name = "Eron Lloyd on GitHub"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/eronlloyd"
+name = "Eron Lloyd on LinkedIn"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/x-twitter"
+link = "https://www.x.com/eronlloyd"
+name = "Eron Lloyd on X (Twitter)"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/instagram"
+link = "https://www.instagram.com/eronlloyd"
+name = "Eron Lloyd on Instagram"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/threads"
+link = "https://www.threads.net/@eronlloyd"
+name = "Eron Lloyd on Threads"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/bluesky"
+link = "https://bsky.app/profile/eronlloyd.bsky.social"
+name = "Eron Lloyd on Bluesky"
