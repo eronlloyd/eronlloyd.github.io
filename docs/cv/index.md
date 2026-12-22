@@ -133,7 +133,7 @@ hide:
     ### Policy and Data Analyst
 
     March on Harrisburg (Cheltenham, PA)<br>
-    2022 to Present
+    2022 to 2024
 
     ### Economic Policy Advisor
 
