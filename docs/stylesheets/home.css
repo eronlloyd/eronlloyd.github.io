@@ -1,0 +1,136 @@
+/* Homepage only: every rule is scoped to a .home-* class used in docs/index.md. */
+
+.md-typeset .home-hero {
+  --home-green: #17452a;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14rem;
+  gap: 3rem;
+  align-items: center;
+  padding: 2.4rem 0;
+  color: #fff;
+  background: var(--home-green);
+  /* Extend the background to the window edges without a horizontal scrollbar. */
+  box-shadow: 0 0 0 100vmax var(--home-green);
+  clip-path: inset(0 -100vmax);
+}
+
+/* Let the hero sit directly under the navigation tabs. */
+.md-main__inner:has(.home-hero) {
+  margin-top: 0;
+}
+
+.md-content__inner:has(.home-hero) {
+  padding-top: 0;
+}
+
+.md-content__inner:has(.home-hero)::before {
+  display: none;
+}
+
+.md-typeset .home-hero h1 {
+  margin: 0 0 0.6rem;
+  color: inherit;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.md-typeset .home-hero p {
+  max-width: 28rem;
+}
+
+.md-typeset .home-hero__lead {
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.md-typeset .home-hero__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.4rem;
+}
+
+.md-typeset .home-hero .md-button {
+  margin: 0.4rem 0.4rem 0 0;
+  color: #fff;
+  border-color: #fff;
+}
+
+.md-typeset .home-hero .home-hero__primary,
+.md-typeset .home-hero .md-button:is(:hover, :focus-visible) {
+  color: var(--home-green);
+  background: #fff;
+  border-color: #fff;
+}
+
+.md-typeset .home-section {
+  margin-top: 2.4rem;
+}
+
+.md-typeset .home-section h2 {
+  margin: 0 0 1rem;
+  font-weight: 700;
+}
+
+.md-typeset .home-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 1.6rem 3rem;
+}
+
+.md-typeset .home-project {
+  border-top: 0.1rem solid var(--md-default-fg-color);
+}
+
+.md-typeset .home-project h3 {
+  margin: 0.8rem 0 0.4rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.md-typeset .home-posts ul,
+.md-typeset .home-posts ul li {
+  margin: 0;
+}
+
+.md-typeset .home-posts ul {
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .home-posts li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.6rem;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-top: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .home-posts span {
+  color: var(--md-default-fg-color--light);
+}
+
+@media (max-width: 44.9375em) {
+  .md-typeset .home-hero {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    padding: 1.6rem 0 2rem;
+  }
+
+  .md-typeset .home-hero__photo {
+    width: 8rem;
+  }
+
+  .md-typeset .home-posts li {
+    flex-direction: column;
+  }
+
+  /* Show the photo above the introduction. */
+  .md-typeset .home-hero > p {
+    order: -1;
+    margin: 0;
+  }
+}
