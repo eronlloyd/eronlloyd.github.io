@@ -9,7 +9,7 @@ categories:
 
 # Upgrade Your Learning for ICT Career Success
 
-![](/assets/images/upgrade_your_learning_for_ict_career_success.png){width="800"}
+![](../../assets/images/upgrade_your_learning_for_ict_career_success.png){width="800"}
 
 !!! note
 

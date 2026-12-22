@@ -9,7 +9,7 @@ categories:
 
 # Certification Review: BICSI Outside Plant (OSP) Designer
 
-![](/assets/images/bicsi_osp_designer_certification_review.png){ width="800" }
+![](../../assets/images/bicsi_osp_designer_certification_review.png){ width="800" }
 
 !!! note
 

@@ -8,7 +8,7 @@ categories:
 
 # Resource Review: BICSI Outside Plant Design Reference Manual (OSPDRM)
 
-![](/assets/images/bicsi_ospdrm_resource_review.png){ width="800" }
+![](../../assets/images/bicsi_ospdrm_resource_review.png){ width="800" }
 
 !!! note
 

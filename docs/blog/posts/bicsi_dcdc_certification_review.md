@@ -9,7 +9,7 @@ categories:
 
 # Certification Review: BICSI Data Center Design Consultant (DCDC)
 
-![](/assets/images/bicsi_dcdc_certification_review.png){width="800"}
+![](../../assets/images/bicsi_dcdc_certification_review.png){width="800"}
 
 !!! note
 
@@ -19,9 +19,9 @@ categories:
 
 **I** ❤️ **data.** So it’s no surprise when I say I love data centers—those amazing buildings that store most of the World’s data and make it available to us all as the Internet and the “Cloud.” The Internet itself is technically a massive network connecting data centers, and the Cloud is technically someone else’s computers, which are typically stored—no surprise again—in data centers.
 
-In this certification review, I’m going to cover the [BICSI Data Center Design Design Consultant (DCDC) certification](https://www.bicsi.org/education-certification/certification/dcdc). It’s been 18 months since my [BICSI OSP certification](https://blog.telecomcraft.com/osp), and it felt especially good to now complete the DCDC.
+In this certification review, I’m going to cover the [BICSI Data Center Design Design Consultant (DCDC) certification](https://www.bicsi.org/education-certification/certification/dcdc). It’s been 18 months since my [BICSI OSP certification](bicsi_osp_certification_review.md), and it felt especially good to now complete the DCDC.
 
-Early in my career I got [pulled into the unfamiliar world of OSP](https://medium.com/telecomcraft/my-journey-into-telecom-66ea9ee0f4aa) and had to crash course it, so getting the OSP designation gave me confidence in and validation of new topics I needed to learn. But in getting the DCDC, it felt like coming home to some of the things I know and do best: managing racks of servers and the network equipment that connect them, along with the critical systems and building envelope that keep everything working.
+Early in my career I got [pulled into the unfamiliar world of OSP](my_journey_into_telecom.md) and had to crash course it, so getting the OSP designation gave me confidence in and validation of new topics I needed to learn. But in getting the DCDC, it felt like coming home to some of the things I know and do best: managing racks of servers and the network equipment that connect them, along with the critical systems and building envelope that keep everything working.
 
 One of my first responsibilities in my ICT career was being the project manager for the construction of two telecommunication huts that would deliver FTTX services across a small city. Each one was fed with diverse network and power sources; housed cable plant, network equipment, and servers; and required HVAC equipment to clean and cool the space. I didn’t realize it at the time, but I was building data centers.
 
@@ -94,7 +94,7 @@ The blueprints actually list what percentage of the exam will involve each topic
 
 I've had a number of people ask me which chapters to focus on, especially those who already took the RCDD. Unlike the TDMM, there are no "core chapters" so the simple answer is "EVERYTHING." But there is strategy in everything, so here's a pro-tip to help: gauge your focus by using the percentages in the blueprint.
 
-![Exam Blueprint.png](/assets/images/bicsi_dcdc_exam_blueprint.png){width="800"}
+![Exam Blueprint.png](../../assets/images/bicsi_dcdc_exam_blueprint.png){width="800"}
 
 For example, the Concept Planning & Analysis area of expertise is 25% of the exam, and reviewing the topics listed under it, you'll see nearly all of them are covered in EDCP, Ch. 2, EDCP, 002-2019, Ch. 5: Site Selection, and 002-2019, Ch 6: Space Planning. In contrast, the Construction Administration & Commissioning area of expertise is 10% of the exam, and is covered by EDCP, Ch. 2, EDCP, Ch. 3, and 002-2019, Ch. 16: Commissioning.
 
