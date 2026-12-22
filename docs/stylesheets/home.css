@@ -47,6 +47,12 @@
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 9 / 10;
+  padding-top: 0.6rem;
+  object-fit: cover;
+  object-position: top;
+  /* The portrait has a transparent background, so give it a light one. */
+  background: #c9dcef;
   border-radius: 0.4rem;
 }
 
