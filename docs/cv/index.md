@@ -50,6 +50,10 @@ hide:
 
     BICSI, 2021
 
+    ### Certified Fiber Characterization Engineer (CFCE)
+
+    Optical Technology Training (OTT), 2026
+
     ### Certified Optical Network Engineer (CONE)
 
     Optical Technology Training (OTT), 2022
