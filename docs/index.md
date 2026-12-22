@@ -59,12 +59,12 @@ budgets.
 </div>
 <div class="home-project" markdown>
 
-### [Democrobot AI](https://www.democrobot.ai)
+### [Democrobot](https://www.democrobot.org)
 
 Open source software for grassroots efforts to pass pro-democracy, anti-corruption legislation
 everywhere, for everyone.
 
-[Visit democrobot.ai](https://www.democrobot.ai)
+[Visit democrobot.org](https://www.democrobot.org)
 
 </div>
 </div>

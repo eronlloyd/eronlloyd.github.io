@@ -25,11 +25,11 @@ hide:
 
     [:octicons-arrow-right-24: Visit ictdesign.tools](https://ictdesign.tools)
 
--   ## :material-robot:{ .lg .middle } Democrobot AI
+-   ## :material-robot:{ .lg .middle } Democrobot
 
     ---
 
-    Democrobot AI is a suite of open source, purpose-built software designed for supporting grassroot
+    Democrobot is a suite of open source, purpose-built software designed for supporting grassroot
     efforts to pass pro-democracy, anti-corruption legislation everywhere, for everyone. I believe that
     by harnessing the power of AI on public data we can develop advanced tools for impactful reform.
 
