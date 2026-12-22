@@ -76,8 +76,8 @@
 
 .md-typeset .home-projects {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
-  gap: 1.6rem 3rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+  gap: 1.6rem 2rem;
 }
 
 .md-typeset .home-project {

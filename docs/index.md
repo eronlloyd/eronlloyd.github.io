@@ -31,22 +31,32 @@ pro-democracy and anti-corruption reform.
 <div class="home-projects" markdown>
 <div class="home-project" markdown>
 
+### [ICT Design Library](https://www.ictdesign.dev/)
+
+An open source Python library of calculations, reference data, and drawings for designing ICT
+infrastructure as code.
+
+[Visit ictdesign.dev](https://www.ictdesign.dev/)
+
+</div>
+<div class="home-project" markdown>
+
+### [ICT Design Tools](https://ictdesign.tools)
+
+Free calculators and lookups for ICT infrastructure design, from conduit fill to optical loss
+budgets.
+
+[Visit ictdesign.tools](https://ictdesign.tools)
+
+</div>
+<div class="home-project" markdown>
+
 ### [Democrobot AI](https://www.democrobot.ai)
 
 Open source software for grassroots efforts to pass pro-democracy, anti-corruption legislation
 everywhere, for everyone.
 
-[Visit democrobot.ai](https://www.democrobot.ai) · [About the project](projects/democrobot.md)
-
-</div>
-<div class="home-project" markdown>
-
-### [Anti-Corruption Policy Toolkit](projects/anti-corruption-toolkit.md)
-
-Best practices, policy templates, and international standards for stopping bribery and fraud
-where it starts.
-
-[About the project](projects/anti-corruption-toolkit.md)
+[Visit democrobot.ai](https://www.democrobot.ai)
 
 </div>
 </div>

@@ -7,6 +7,24 @@ hide:
 
 <div class="grid cards" markdown>
 
+-   ## :material-language-python:{ .lg .middle } ICT Design Library
+
+    ---
+
+    An open source Python library of calculations, reference data, and drawings for designing ICT
+    infrastructure as code. It covers pathways, cabling, optical links, spaces, power, and networks.
+
+    [:octicons-arrow-right-24: Visit ictdesign.dev](https://www.ictdesign.dev/)
+
+-   ## :material-calculator:{ .lg .middle } ICT Design Tools
+
+    ---
+
+    Free calculators and lookups for ICT infrastructure design, including conduit fill, optical loss
+    budgets, rack layouts, and subnets.
+
+    [:octicons-arrow-right-24: Visit ictdesign.tools](https://ictdesign.tools)
+
 -   ## :material-robot:{ .lg .middle } Democrobot AI
 
     ---
