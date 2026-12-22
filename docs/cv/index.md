@@ -22,7 +22,7 @@ hide:
 
     ### M.S. in Data Science
 
-    Lewis Univerity (Romeoville, IL)<br>
+    Lewis University (Romeoville, IL)<br>
     2016-2018
 
     ### B.A. in Economics
@@ -40,7 +40,7 @@ hide:
 
     ### Registered Communications Distribution Designer (RCDD)
 
-    BISCI, 2024
+    BICSI, 2024
 
     ### Data Center Design Consultant (DCDC)
 
@@ -82,10 +82,15 @@ hide:
 -   ## :fontawesome-solid-business-time:{ .md .middle } Employment
     ---
 
+    ### ICT Design Engineering Manager
+
+    Amazon Web Services (AWS) (Herndon, VA)<br>
+    2026 to Present
+
     ### Senior Systems Specialist
 
     Bala Consulting Engineers (Wayne, PA)<br>
-    2024 to Present
+    2024 to 2026
 
     ### Data Center Manager
 
