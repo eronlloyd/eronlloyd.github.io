@@ -1,7 +1,7 @@
 [project]
 site_name = "Eron Lloyd"
 site_url = "https://www.eronlloyd.com"
-extra_css = ["stylesheets/colors.css", "stylesheets/home.css"]
+extra_css = ["stylesheets/colors.css", "stylesheets/header.css", "stylesheets/home.css"]
 nav = [
   { "Home" = "index.md" },
   { "About" = "about.md" },
