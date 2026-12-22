@@ -50,6 +50,10 @@ hide:
 
     BICSI, 2021
 
+    ### Certified Fiber Characterization Engineer (CFCE)
+
+    Optical Technology Training (OTT), 2026
+
     ### Certified Optical Network Engineer (CONE)
 
     Optical Technology Training (OTT), 2022
@@ -133,7 +137,7 @@ hide:
     ### Policy and Data Analyst
 
     March on Harrisburg (Cheltenham, PA)<br>
-    2022 to Present
+    2022 to 2024
 
     ### Economic Policy Advisor
 
