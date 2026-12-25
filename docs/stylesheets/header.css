@@ -1,0 +1,11 @@
+/* Line the search bar up with the right edge of the page content. */
+@media screen and (min-width: 60em) {
+  /* The theme reserves this space for a repository link, which the site doesn't use. */
+  .md-header__source:not(:has(*)) {
+    display: none;
+  }
+
+  .md-header .md-search {
+    margin-inline-end: 0.6rem;
+  }
+}
