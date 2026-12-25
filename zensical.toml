@@ -48,6 +48,13 @@ post_url_format = "{slug}"
 
 [project.plugins.tags]
 
+# Lets the homepage list the latest posts; pages opt in with "render_macros: true".
+[project.plugins.macros]
+module_name = "site_macros"
+render_by_default = false
+on_error_fail = true
+on_undefined = "strict"
+
 [project.markdown_extensions]
 admonition = {}
 attr_list = {}
